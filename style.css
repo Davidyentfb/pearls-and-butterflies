@@ -217,6 +217,30 @@ a:hover { color: var(--purple-dark); }
 
 .card p { margin: 0; color: var(--muted); }
 
+/* Gallery */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-item { margin: 0; }
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.gallery-item figcaption {
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--purple-dark);
+}
+
 /* Service areas */
 
 .areas {
@@ -359,7 +383,7 @@ a:hover { color: var(--purple-dark); }
 @media (max-width: 560px) {
   .hero { padding: 44px 0 40px; }
   .hero h1 { font-size: 1.9rem; }
-  .cards, .cards-three, .areas { grid-template-columns: 1fr; }
+  .cards, .cards-three, .areas, .gallery { grid-template-columns: 1fr; }
   .field-row { grid-template-columns: 1fr; }
   .header-phone { display: none; }
   .hero-actions .btn { width: 100%; }

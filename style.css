@@ -160,6 +160,23 @@ a:hover { color: var(--purple-dark); }
   color: var(--muted);
 }
 
+.hero-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  margin-top: 36px;
+}
+
+.why-figure { margin: 0 0 32px; }
+
+.why-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+}
+
 /* Sections */
 
 .section { padding: 56px 0; }
